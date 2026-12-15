@@ -1,0 +1,67 @@
+name: Sauvegarde CashFlow + keep-alive
+
+# Deux rôles seulement :
+#  1. empêcher la mise en pause du projet Supabase (ping quotidien)
+#  2. déposer une copie des données hors de Supabase, dans l'historique git
+# Le snapshot quotidien, lui, tourne désormais DANS Supabase (pg_cron) :
+# ce workflow n'appelle plus aucune fonction RPC.
+
+on:
+  schedule:
+    - cron: '0 19 * * *'   # 19:00 UTC = 06:00 à Nouméa
+  workflow_dispatch:        # permet de le lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  sauvegarde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ping keep-alive
+        env:
+          URL: ${{ secrets.SUPABASE_URL }}
+          ANON: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          curl -sS -X POST "$URL/rest/v1/keep_alive" \
+            -H "apikey: $ANON" \
+            -H "Authorization: Bearer $ANON" \
+            -H "Content-Type: application/json" \
+            -d '{}' -o /dev/null -w 'keep_alive : HTTP %{http_code}\n'
+
+      - name: Export des données
+        env:
+          URL: ${{ secrets.SUPABASE_URL }}
+          SRV: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          mkdir -p sauvegarde
+          curl -sS --fail \
+            "$URL/rest/v1/cashflow_data?select=user_id,data,updated_at" \
+            -H "apikey: $SRV" -H "Authorization: Bearer $SRV" \
+            | python3 -m json.tool > sauvegarde/cashflow_data.json
+          curl -sS --fail \
+            "$URL/rest/v1/cashflow_snapshots?select=user_id,snapshot_date&order=snapshot_date.desc&limit=500" \
+            -H "apikey: $SRV" -H "Authorization: Bearer $SRV" \
+            | python3 -m json.tool > sauvegarde/liste_snapshots.json
+
+      - name: Garde-fou — ne jamais écraser par un export vide
+        run: |
+          taille=$(stat -c%s sauvegarde/cashflow_data.json)
+          comptes=$(python3 -c "import json;print(len(json.load(open('sauvegarde/cashflow_data.json'))))")
+          echo "Export : $taille octets, $comptes comptes"
+          if [ "$taille" -lt 1000 ] || [ "$comptes" -lt 1 ]; then
+            echo "::error::Export suspect (vide ou tronqué). La sauvegarde précédente est conservée."
+            git checkout -- sauvegarde/ 2>/dev/null || true
+            exit 1
+          fi
+
+      - name: Commit
+        run: |
+          date -u +"Dernier passage : %Y-%m-%d %H:%M UTC" > sauvegarde/dernier-passage.txt
+          git config user.name  "sauvegarde-auto"
+          git config user.email "actions@github.com"
+          git add sauvegarde/
+          git commit -m "Sauvegarde du $(date -u +%Y-%m-%d)"
+          git push
