@@ -1,0 +1,2359 @@
+[
+    {
+        "user_id": "49ea29a1-175b-4044-bc44-c3c451c340da",
+        "data": {
+            "goals": [],
+            "version": "3.0",
+            "operations": [],
+            "adjustments": {},
+            "lastModifiedAt": 1782193889281,
+            "safetyMattress": 3,
+            "defaultCurrency": "EUR",
+            "savingsAccounts": [],
+            "startingBalance": 0,
+            "criticalThreshold": 500,
+            "savingsAdjustments": {}
+        },
+        "updated_at": "2026-06-23T05:51:30.782+00:00"
+    },
+    {
+        "user_id": "4e8a036b-7ff8-4275-8188-e61e57a3c47c",
+        "data": {
+            "goals": [],
+            "version": "3.0",
+            "operations": [
+                {
+                    "id": "mkhqjoeahhbcc457dga",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "SALAIRE EEC",
+                    "amount": 345000,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-12-27"
+                },
+                {
+                    "id": "mkhqmoc23f5vu91i9ew",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "PRIME ANNUELLE - 13\u00e8me mois",
+                    "amount": 350000,
+                    "category": "SALAIRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-12-05"
+                },
+                {
+                    "id": "mkhqor96o2x713diweh",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "PRIME ANNUELLE - INTERESSEMENT",
+                    "amount": 300000,
+                    "category": "SALAIRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2028-06-25"
+                },
+                {
+                    "id": "mkhqtcuu6akmp0bp9wv",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Charges communes (Loyer + Bouffe)",
+                    "amount": 155000,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhqumfyl3dxsuktmu",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "SCPI",
+                    "amount": 90000,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhqvcn7trweohgqoqh",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "SCPI",
+                    "amount": 90000,
+                    "category": "AUTRE",
+                    "frequency": "QUARTERLY",
+                    "startDate": "2027-02-01"
+                },
+                {
+                    "id": "mkhqw2nrzrjekum6sm",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE HABITATION OUEMO",
+                    "amount": 15500,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhqwjqaj2qqkbf4hh",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "COPRO OUEMO 3 SUR 4",
+                    "amount": 30000,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-07-01"
+                },
+                {
+                    "id": "mkhqxu8m0wo799v3bhm",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE VOITURE MOI SWIFT",
+                    "amount": 70000,
+                    "category": "TRANSPORT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-05-15"
+                },
+                {
+                    "id": "mkhqykd3s82yak37z4o",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "IMPOTS FONCIERS OUEMO",
+                    "amount": 15529,
+                    "category": "IMPOTS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-09-01"
+                },
+                {
+                    "id": "mkhr16pjh576x6bwq05",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "CREDIT OUEMO",
+                    "amount": 64541,
+                    "endDate": "2029-10-15",
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-15"
+                },
+                {
+                    "id": "mkhr21hnjvq81pqs7fp",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "LOYER OUEMO",
+                    "amount": 64347,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-25"
+                },
+                {
+                    "id": "mkhr4gp3ujzqbqlb6lq",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "IMPOTS SCPI MENS.",
+                    "amount": 1400,
+                    "category": "IMPOTS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhr4wcndvs7l9d9hod",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "IMPOTS SCPI AN.",
+                    "amount": 50000,
+                    "category": "IMPOTS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-12-01"
+                },
+                {
+                    "id": "mkhr5fnv0lesuhvctiv",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION CORENTIN",
+                    "amount": 7000,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhr7sn3ztjo5isf989",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "IMPOTS AN.",
+                    "amount": 50000,
+                    "category": "IMPOTS",
+                    "frequency": "QUARTERLY",
+                    "startDate": "2027-03-01"
+                },
+                {
+                    "id": "mkhrba2jqgr44u8j34h",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ESSENCE MOI",
+                    "amount": 9000,
+                    "category": "TRANSPORT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhrcacfvia1qgicph",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "CANTINE CORENTIN FEV.",
+                    "amount": 16500,
+                    "category": "ALIMENTATION",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-02-01"
+                },
+                {
+                    "id": "mkhrd2wjfv6t5pg9oun",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "SPORT CORENTIN",
+                    "amount": 21000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-12-13"
+                },
+                {
+                    "id": "mkhrdym8w1xv8kew5i",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ESTHETICIENNE",
+                    "amount": 7500,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhrkio0uhrbv326l7",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ARGENT POCHE TIPHAINE",
+                    "amount": 30000,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mkhrqfewnwc7vm102x",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ENTRETIEN VOITURE",
+                    "amount": 60000,
+                    "category": "TRANSPORT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-11-01"
+                },
+                {
+                    "id": "mkhsnyjavfy5rja7xtc",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE VIE",
+                    "amount": 275000,
+                    "category": "AUTRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-10-01"
+                },
+                {
+                    "id": "mkhsvydjoo9rg66aqrg",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN Avril",
+                    "amount": 7000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-04-01"
+                },
+                {
+                    "id": "mkht3sr3403vbwtiyxc",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "VOYAGE BRISBANE/SYDNEY MAI 2026",
+                    "amount": 230000,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mkj0445zj3azo13qh2",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "VACANCES AN. 1",
+                    "amount": 350000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2028-01-01"
+                },
+                {
+                    "id": "mntfxdagl6xrbmaipj",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "PRIME ANNUELLE - OBJECTIFS",
+                    "amount": 175000,
+                    "category": "AUTRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-12-25"
+                },
+                {
+                    "id": "mntgi4j58clgzf9gfui",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Pension ALEX",
+                    "amount": 37500,
+                    "endDate": "2028-08-01",
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mntgm8shbnm5h1ng3cb",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Charges locatives 2026 (Eau, Elec et Tel)",
+                    "amount": 16000,
+                    "endDate": "2027-01-01",
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mntgrnlcj9asc0xmdlm",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ENTRETIEN OUEMO",
+                    "amount": 315000,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mntgujshuk4zidxqi7k",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "PATENTE 2026",
+                    "amount": 25000,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mntgwnnt66q8knd070l",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Sport Tiphaine",
+                    "amount": 5500,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mntgxrld02drbkexolzx",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE HABITATION RECEIVING",
+                    "amount": 20000,
+                    "category": "AUTRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-04-01"
+                },
+                {
+                    "id": "mntgybepvmwjrcao0g",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI JUIN",
+                    "amount": 5000,
+                    "category": "AUTRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-06-29"
+                },
+                {
+                    "id": "mntgyqtt3i0fcoyvxwn",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur Corentin",
+                    "amount": 3500,
+                    "category": "AUTRE",
+                    "frequency": "QUARTERLY",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mnth0nwxscvks4h8po",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Voiturette Corentin",
+                    "amount": 55000,
+                    "category": "TRANSPORT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mnthndj53ys579x284s",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "VACANCES AN.  2",
+                    "amount": 350000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2028-06-01"
+                },
+                {
+                    "id": "mnthuqdtnxlkd92aq58",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN Juin",
+                    "amount": 7000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-06-01"
+                },
+                {
+                    "id": "mnthv7s1ro1az6iclf9",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN Aout",
+                    "amount": 7000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-08-01"
+                },
+                {
+                    "id": "mnthvq01wwk0xqzcfvr",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN Octobre",
+                    "amount": 7000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-10-01"
+                },
+                {
+                    "id": "mnthwil6dnwqtu8c8qh",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN NOV",
+                    "amount": 14000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-11-01"
+                },
+                {
+                    "id": "mnthwsxen9tzuj5ub8k",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN DEC",
+                    "amount": 14000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mnthxfn0k7kt7ehkuu",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN JANV",
+                    "amount": 14000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mnthxyqgm2oiccv7ted",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "DOTATION VACANCES CORENTIN FEV",
+                    "amount": 7000,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-02-01"
+                },
+                {
+                    "id": "mnzos2db5vujvrg7hu7",
+                    "date": "2026-12-05",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "PRIME 2026 - 1/2 13\u00e8me mois",
+                    "amount": 25000,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mnzot6zbnccz7267wmi",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Anniv Justin",
+                    "amount": 50000,
+                    "category": "AUTRE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-04-01"
+                },
+                {
+                    "id": "morojtxu1vnpzgjd924",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE VOITURETTE CORENTIN",
+                    "amount": 85000,
+                    "endDate": "2030-09-01",
+                    "category": "TRANSPORT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-06-01"
+                },
+                {
+                    "id": "moroksxd1baegvnz5su",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ESSENCE MIMI",
+                    "amount": 7500,
+                    "category": "TRANSPORT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-04-01"
+                },
+                {
+                    "id": "mpkjmsg2eribwo5",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "No\u00ebl",
+                    "amount": 50000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mpw19glwu7ytg7v",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Remboursement CAFAT",
+                    "amount": 50000,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mq94kwtux2crce7",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "CANTINE CORENTIN JUIN",
+                    "amount": 16500,
+                    "category": "ALIMENTATION",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-06-01"
+                },
+                {
+                    "id": "mq94lsoafwryglj",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "CANTINE CORENTIN SEPT.",
+                    "amount": 16500,
+                    "category": "ALIMENTATION",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-09-01"
+                },
+                {
+                    "id": "mqadyam4hal7kkm",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "PRESTATIONS FAMILIALES",
+                    "amount": 8212,
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-05"
+                },
+                {
+                    "id": "mqix6dxj7g1r4n7",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "COPRO OUEMO 4 SUR 4",
+                    "amount": 60000,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-09-01"
+                },
+                {
+                    "id": "mqix76qjctb41d0",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "COPRO OUEMO 1 SUR 4",
+                    "amount": 30000,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mqix7vzi47pukd1",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "COPRO OUEMO 2 SUR 4",
+                    "amount": 30000,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-03-01"
+                },
+                {
+                    "id": "mqrj52bjj4jwr45",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI AOUT",
+                    "amount": 5000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-08-28"
+                },
+                {
+                    "id": "mqrj5ic2e9uaaw1",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI OCTOBRE",
+                    "amount": 6000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-10-29"
+                },
+                {
+                    "id": "mqrj64nboqykzb7",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI DECEMBRE",
+                    "amount": 5000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-12-27"
+                },
+                {
+                    "id": "mqrj72n7utj8907",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI FEVRIER",
+                    "amount": 5000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-02-28"
+                },
+                {
+                    "id": "mqrj7nzj94h5j9w",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Coiffeur MOI AVRIL",
+                    "amount": 5000,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2027-04-29"
+                },
+                {
+                    "id": "msl1ly9kv7asb2w",
+                    "date": "2027-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "VOYAGE BRISBANE - Argent poche",
+                    "amount": 50000,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "msl2gftn0xl5qiz",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Charges locatives (Elec, OPT et MLS)",
+                    "amount": 8000,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-02-01"
+                },
+                {
+                    "id": "msl2hb1nx31cqil",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Charges locatives - CDE",
+                    "amount": 7500,
+                    "category": "LOGEMENT",
+                    "frequency": "QUARTERLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mwlso042zwy2xov",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "ASSURANCE VOITURE MOI RAV 4",
+                    "amount": 50000,
+                    "endDate": "2028-05-15",
+                    "category": "TRANSPORT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-05-15"
+                }
+            ],
+            "adjustments": {},
+            "lastModifiedAt": 1796882291824,
+            "safetyMattress": 3,
+            "defaultCurrency": "EUR",
+            "savingsAccounts": [],
+            "startingBalance": 1999360,
+            "criticalThreshold": 500,
+            "savingsAdjustments": {}
+        },
+        "updated_at": "2026-12-10T05:58:13.328+00:00"
+    },
+    {
+        "user_id": "c7d845e3-87f7-47d6-84b7-175c3178420a",
+        "data": {
+            "goals": [],
+            "version": "3.0",
+            "operations": [
+                {
+                    "id": "mk1tpuyak1epqsaufjf",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Salaire",
+                    "amount": 6335,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mk1u8oa4jdnlx4l976d",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Argent K\u00e9ziah",
+                    "amount": 750,
+                    "endDate": "2027-08-01",
+                    "category": "FAMILLE",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-03-01"
+                },
+                {
+                    "id": "mk1u9lyo6sforiv0i2r",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Augmentation salaire",
+                    "amount": 250,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-01"
+                },
+                {
+                    "id": "mk1ualnjqnti2a9jik",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Etudes K\u00e9ziah",
+                    "amount": 300,
+                    "endDate": "2032-08-01",
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-09-01"
+                },
+                {
+                    "id": "mk1uc6tricnixvxg32k",
+                    "date": "2026-02-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Vacances Po\u00e9 et Ouv\u00e9a",
+                    "amount": 1050,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1ud0a273c2zkr1y3s",
+                    "date": "2026-03-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "WE amoureux",
+                    "amount": 335,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1udwcpik45pjl4k3",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Anniversaire Justin",
+                    "amount": 1000,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1uemog49eou5tisph",
+                    "date": "2026-12-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Semaine amoureux",
+                    "amount": 600,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1y7hyrtoc77x1d3ls",
+                    "date": "2026-07-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "WE amoureux",
+                    "amount": 335,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1y8xf7u9g222z7kl",
+                    "date": "2026-08-26",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Imp\u00f4ts",
+                    "amount": 670,
+                    "category": "IMPOTS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1ya1nenfthrf1orai",
+                    "date": "2026-09-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "18 ans K\u00e9ziah",
+                    "amount": 800,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1ybw9vn3xa0wqeqz",
+                    "date": "2026-10-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Vacances Tha\u00eflande",
+                    "amount": 3000,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1ye4zo3c2wpy9gywl",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Kdos D\u00e9cembre et no\u00ebl",
+                    "amount": 800,
+                    "category": "LOISIRS",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mk1yfy18inrfi5yhw4",
+                    "date": "2027-09-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Imp\u00f4ts 2027",
+                    "amount": 10000,
+                    "category": "IMPOTS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1ymcrykpnddfiuyo",
+                    "date": "2027-08-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Installation K\u00e9ziah et vacances",
+                    "amount": 4500,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk1yno2kw07u5zy7ud",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Vacances annuelles",
+                    "amount": 9500,
+                    "category": "VACANCES",
+                    "frequency": "ANNUAL",
+                    "startDate": "2028-10-01"
+                },
+                {
+                    "id": "mk1zacvz1nbwtap887e",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Assurance Appart",
+                    "amount": 130,
+                    "category": "LOGEMENT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-05-01"
+                },
+                {
+                    "id": "mk1zxrvd0bywfgj1uucm",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "WE amoureux",
+                    "amount": 360,
+                    "category": "VACANCES",
+                    "frequency": "QUARTERLY",
+                    "startDate": "2027-04-01"
+                },
+                {
+                    "id": "mk1zzjwtfgy4cjuhmqf",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Augmentation salaire 2",
+                    "amount": 300,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2028-01-01"
+                },
+                {
+                    "id": "mk3428kgrjh60t3jfa9",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "R\u00e9duction frais Kez' NC",
+                    "amount": 335,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-09-01"
+                },
+                {
+                    "id": "mk3np5uo3s7ozpj9igc",
+                    "date": "2026-03-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Imp\u00f4ts d\u00e9but 2026",
+                    "amount": 1360,
+                    "category": "IMPOTS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mk4kwp0na9kdheher4n",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Imp\u00f4ts mensualis\u00e9s",
+                    "amount": 850,
+                    "category": "IMPOTS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2028-01-01"
+                },
+                {
+                    "id": "mkabpvq3cdh7gi44e2",
+                    "date": "2027-02-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Billet Installation Kez'",
+                    "amount": 3000,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mkd46zi8xtv5fz121li",
+                    "date": "2027-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Vacances amoureux 2027",
+                    "amount": 2314,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mkeyr0iqrx8tuy9s2f8",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Entretien annuel voiture",
+                    "amount": 500,
+                    "category": "TRANSPORT",
+                    "frequency": "ANNUAL",
+                    "startDate": "2026-12-01"
+                },
+                {
+                    "id": "mkeyst1l5g50ob605zu",
+                    "date": "2027-10-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Abonnement protonmail (2ans)",
+                    "amount": 650,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mkeuiq505pt181yoov3",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Bouffe K\u00e9ziah midi",
+                    "amount": 70,
+                    "endDate": "2026-12-01",
+                    "category": "ALIMENTATION",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknfkpfhgk1xoil2dw",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Compte joint (logement, nourriture)",
+                    "amount": 1860,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkkngti0a6ulsj7k3i9",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Abonnements mensuels",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknhm3gguajlzc06fv",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Essence",
+                    "amount": 100,
+                    "category": "TRANSPORT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknk0m7n4151kn693",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Sant\u00e9 exceptionnel (\u00e9pargne)",
+                    "amount": 80,
+                    "category": "EPARGNE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknk6n451ji1ip34ht",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Sant\u00e9 courant",
+                    "amount": 80,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknm21rfkyx60rrso",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cr\u00e9dit conso meuble",
+                    "amount": 513,
+                    "endDate": "2027-12-01",
+                    "category": "CREDITS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknnzf6rnp6xrecwl",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "cr\u00e9dit voiture",
+                    "amount": 348,
+                    "endDate": "2027-03-01",
+                    "category": "CREDITS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknpbbuqd8vucl8b4j",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "SCI Koutio",
+                    "amount": 226,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknqblygt6iicgno74",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Assurance voiture",
+                    "amount": 75,
+                    "category": "TRANSPORT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknrhp24mbrj6fo979",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Pension alimentaire",
+                    "amount": 587,
+                    "endDate": "2027-08-01",
+                    "category": "ALIMENTATION",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknspre1huucyt3z67h",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Mutuelle K\u00e9ziah",
+                    "amount": 13,
+                    "endDate": "2027-08-01",
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkkntmvksazpkvqkvqg",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Lyc\u00e9e K\u00e9ziah",
+                    "amount": 48,
+                    "endDate": "2026-12-01",
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknueya108a7pw05u1",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "PEL K\u00e9ziah",
+                    "amount": 22.5,
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknv4pephvd02uc2zt",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Frais bancaires",
+                    "amount": 15,
+                    "category": "CREDITS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknvhybc7n6tkz6y8h",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Portable justin",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknvyefjg4r307f68",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Portable K\u00e9ziah",
+                    "amount": 8.5,
+                    "endDate": "2027-08-01",
+                    "category": "FAMILLE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknw7bpnyr78j40nun",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Unicef",
+                    "amount": 18,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkknxenk2ylw94aoyk5",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Argent Poche Justin",
+                    "amount": 350,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkko6lhxq0deoh2h2ea",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Charges (eau, elec)",
+                    "amount": 240,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mkko7oigl361he4oir",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Estheticienne",
+                    "amount": 80,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-01-01"
+                },
+                {
+                    "id": "mklncgvb00c7pj91guy5a",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Augmentation salaire 3",
+                    "amount": 250,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2030-01-01"
+                },
+                {
+                    "id": "mkq12ecw2vnxcb0n57y",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Repas fac K\u00e9ziah",
+                    "amount": 200,
+                    "endDate": "2027-07-01",
+                    "category": "ALIMENTATION",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-02-01"
+                },
+                {
+                    "id": "mnr3jl0175hmlyfcnhp",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "D\u00e9m\u00e9nagement - Am\u00e9nagement",
+                    "amount": 1850,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862744625_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "\u2705 Salaire",
+                    "amount": 6335,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862744626_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Ajustement: Salaire",
+                    "amount": -6335,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862747204_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Compte joint (logement, nourriture)",
+                    "amount": 1860,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862747204_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Compte joint (logement, nourriture)",
+                    "amount": -1860,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862748288_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Pension alimentaire",
+                    "amount": 587,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862748288_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Pension alimentaire",
+                    "amount": -587,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862749309_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Cr\u00e9dit conso meuble",
+                    "amount": 513,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862749309_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Cr\u00e9dit conso meuble",
+                    "amount": -513,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862750624_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Argent Poche Justin",
+                    "amount": 350,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862750624_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Argent Poche Justin",
+                    "amount": -350,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862752510_REAL",
+                    "date": "2026-04-10",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 cr\u00e9dit voiture",
+                    "amount": 348,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1775862752510_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: cr\u00e9dit voiture",
+                    "amount": -348,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032031697_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 SCI Koutio",
+                    "amount": 226,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032031697_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: SCI Koutio",
+                    "amount": -226,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032038260_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Assurance voiture",
+                    "amount": 75,
+                    "category": "TRANSPORT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032038260_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Assurance voiture",
+                    "amount": -75,
+                    "category": "TRANSPORT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032064842_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Bouffe K\u00e9ziah midi",
+                    "amount": 70,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032064842_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Bouffe K\u00e9ziah midi",
+                    "amount": -70,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032065797_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Abonnements mensuels",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032065797_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Abonnements mensuels",
+                    "amount": -50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032072493_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Cagnotte vacances Kez'",
+                    "amount": 50,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032072493_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Cagnotte vacances Kez'",
+                    "amount": -50,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032075501_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Portable justin",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032075501_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Portable justin",
+                    "amount": -50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032776927_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Lyc\u00e9e K\u00e9ziah",
+                    "amount": 48,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032776927_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Lyc\u00e9e K\u00e9ziah",
+                    "amount": -48,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032777715_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 PEL K\u00e9ziah",
+                    "amount": 22.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032777715_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: PEL K\u00e9ziah",
+                    "amount": -22.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032779868_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Unicef",
+                    "amount": 18,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032779868_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Unicef",
+                    "amount": -18,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032780625_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Frais bancaires",
+                    "amount": 15,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032780625_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Frais bancaires",
+                    "amount": -15,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032782275_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Mutuelle K\u00e9ziah",
+                    "amount": 13,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032782275_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Mutuelle K\u00e9ziah",
+                    "amount": -13,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032783047_REAL",
+                    "date": "2026-04-12",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Portable K\u00e9ziah",
+                    "amount": 8.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1776032783047_OFF",
+                    "date": "2026-04-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Portable K\u00e9ziah",
+                    "amount": -8.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926769044_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "\u2705 Salaire",
+                    "amount": 6335,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926769044_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Ajustement: Salaire",
+                    "amount": -6335,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926771182_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Compte joint (logement, nourriture)",
+                    "amount": 1860,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926771182_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Compte joint (logement, nourriture)",
+                    "amount": -1860,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926774835_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Pension alimentaire",
+                    "amount": 587,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926774835_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Pension alimentaire",
+                    "amount": -587,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926775765_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Cr\u00e9dit conso meuble",
+                    "amount": 513,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926775765_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Cr\u00e9dit conso meuble",
+                    "amount": -513,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926778022_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Argent Poche Justin",
+                    "amount": 350,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926778022_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Argent Poche Justin",
+                    "amount": -350,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926778968_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 cr\u00e9dit voiture",
+                    "amount": 348,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926778968_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: cr\u00e9dit voiture",
+                    "amount": -348,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926782476_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 SCI Koutio",
+                    "amount": 226,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926782476_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: SCI Koutio",
+                    "amount": -226,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926783364_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Assurance Appart",
+                    "amount": 130,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926783364_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Assurance Appart",
+                    "amount": -130,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926787097_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Sant\u00e9 exceptionnel (\u00e9pargne)",
+                    "amount": 80,
+                    "category": "EPARGNE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926787097_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Sant\u00e9 exceptionnel (\u00e9pargne)",
+                    "amount": -80,
+                    "category": "EPARGNE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926891549_PAY",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Charges (eau, elec) (Solde)",
+                    "amount": 192,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926891549_CLOSE",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cl\u00f4ture: Charges (eau, elec)",
+                    "amount": -240,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926901657_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Assurance voiture",
+                    "amount": 75,
+                    "category": "TRANSPORT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926901657_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Assurance voiture",
+                    "amount": -75,
+                    "category": "TRANSPORT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926998407_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Bouffe K\u00e9ziah midi",
+                    "amount": 70,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777926998407_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Bouffe K\u00e9ziah midi",
+                    "amount": -70,
+                    "category": "ALIMENTATION",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927001694_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Abonnements mensuels",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927001694_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Abonnements mensuels",
+                    "amount": -50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927004214_SKIP",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Annul\u00e9: Cagnotte vacances Kez'",
+                    "amount": -50,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927235516_PAY",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Portable justin (Solde)",
+                    "amount": 67,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927235516_CLOSE",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cl\u00f4ture: Portable justin",
+                    "amount": -50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927478400_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Lyc\u00e9e K\u00e9ziah",
+                    "amount": 48,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927478400_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Lyc\u00e9e K\u00e9ziah",
+                    "amount": -48,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927480194_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 PEL K\u00e9ziah",
+                    "amount": 22.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927480194_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: PEL K\u00e9ziah",
+                    "amount": -22.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927481123_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Unicef",
+                    "amount": 18,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927481123_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Unicef",
+                    "amount": -18,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927482918_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Frais bancaires",
+                    "amount": 15,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927482918_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Frais bancaires",
+                    "amount": -15,
+                    "category": "CREDITS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927485024_REAL",
+                    "date": "2026-05-04",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Mutuelle K\u00e9ziah",
+                    "amount": 13,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927485024_OFF",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Ajustement: Mutuelle K\u00e9ziah",
+                    "amount": -13,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1777927490452_SKIP",
+                    "date": "2026-05-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Annul\u00e9: Portable K\u00e9ziah",
+                    "amount": -8.5,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1780638396422_PAY",
+                    "date": "2026-06-05",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Charges (eau, elec) (Solde)",
+                    "amount": 240,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1780638396422_CLOSE",
+                    "date": "2026-06-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cl\u00f4ture: Charges (eau, elec)",
+                    "amount": -240,
+                    "category": "LOGEMENT",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mque4g3nxlsf8l8",
+                    "date": "2027-01-01",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "Rattrapage salaire 2026",
+                    "amount": 1500,
+                    "category": "SALAIRE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mrl8rn92x9p8ts6",
+                    "date": "2026-07-14",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "WE amoureux 09/26 et 11/26",
+                    "amount": 785,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "ms5k068h1sxskjq",
+                    "date": "2026-12-02",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Stage NZ Kez",
+                    "amount": 1800,
+                    "category": "VACANCES",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mtcm8anhfqvei88",
+                    "date": "2026-09-15",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Bouffe amoureux Bulles Farino",
+                    "amount": 360,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1789683905101_PAY",
+                    "date": "2026-09-17",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 Bouffe amoureux Bulles Farino (Solde)",
+                    "amount": 190,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1789683905101_CLOSE",
+                    "date": "2026-09-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cl\u00f4ture: Bouffe amoureux Bulles Farino",
+                    "amount": -360,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1789683946156_PAY",
+                    "date": "2026-09-17",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "\u2705 18 ans K\u00e9ziah (Solde)",
+                    "amount": 600,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "1789683946156_CLOSE",
+                    "date": "2026-09-01",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Cl\u00f4ture: 18 ans K\u00e9ziah",
+                    "amount": -800,
+                    "category": "FAMILLE",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mw5yfo086ihos6q",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Frais Revolut",
+                    "amount": 19,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-11-07"
+                },
+                {
+                    "id": "mwfw5kierjouwlq",
+                    "date": "2026-11-14",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Billet Australie 2026",
+                    "amount": 533,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                },
+                {
+                    "id": "mwfx81yp5zz4qqn",
+                    "date": "2026-11-14",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Location voiture Brisbane",
+                    "amount": 153,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE"
+                }
+            ],
+            "adjustments": {
+                "2026-01": 2500,
+                "2026-05": 2278
+            },
+            "lastModifiedAt": 1797282391343,
+            "safetyMattress": 3,
+            "defaultCurrency": "EUR",
+            "savingsAccounts": [],
+            "startingBalance": 5449,
+            "criticalThreshold": 500,
+            "savingsAdjustments": {}
+        },
+        "updated_at": "2026-12-14T21:06:32.847+00:00"
+    },
+    {
+        "user_id": "3b9fa734-b52b-4372-b466-8c65d521ba17",
+        "data": {
+            "goals": [],
+            "version": "3.0",
+            "operations": [
+                {
+                    "id": "mqr4mr9ow8a4d2e",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "INCOME",
+                    "label": "Salaire AB",
+                    "amount": 511392,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-06-25"
+                },
+                {
+                    "id": "mqr4nfhn7tr4gdi",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "INCOME",
+                    "label": "Salaire CB",
+                    "amount": 556593,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-06-30"
+                },
+                {
+                    "id": "mqr4o3rnudhfhla",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Imp\u00f4ts",
+                    "amount": 104750,
+                    "category": "IMPOTS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4oovgdwhb3ng",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Assurances",
+                    "amount": 27122,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4pdgzczhdhhv",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Assurance vie",
+                    "amount": 29243,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4qb9sjwt1f9r",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Internet Nautile",
+                    "amount": 5000,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-05"
+                },
+                {
+                    "id": "mqr4qyhnevdigg3",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Netflix",
+                    "amount": 1890,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-20"
+                },
+                {
+                    "id": "mqr4uffz6tszt2p",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Amazon Prime",
+                    "amount": 834,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-08"
+                },
+                {
+                    "id": "mqr4v3u5fn4q4uu",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "OPT AB",
+                    "amount": 6000,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4vn80l3ysn7y",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Apple Music",
+                    "amount": 1311,
+                    "category": "LOISIRS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4w2uj4w1t5f5",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Apple Cloud",
+                    "amount": 357,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-15"
+                },
+                {
+                    "id": "mqr4wss8vo5rbp1",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Epargne",
+                    "amount": 20000,
+                    "category": "EPARGNE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-01"
+                },
+                {
+                    "id": "mqr4x9ihoojxxdk",
+                    "tags": [
+                        "AB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Casden AB",
+                    "amount": 2627,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-01"
+                },
+                {
+                    "id": "mqr4ytwgbuhkpi3",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Pr\u00eat appartement",
+                    "amount": 231636,
+                    "category": "CREDITS",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-05"
+                },
+                {
+                    "id": "mqr4zgk74yvwoyp",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Location marina",
+                    "amount": 26585,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-10"
+                },
+                {
+                    "id": "mqr4zxt1anpimgm",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Assurance Tacoma",
+                    "amount": 11990,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-05"
+                },
+                {
+                    "id": "mqr50i6o7hkv9fe",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "OPT CB",
+                    "amount": 12730,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-20"
+                },
+                {
+                    "id": "mqr519go592jr32",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Apple CP",
+                    "amount": 1549,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-20"
+                },
+                {
+                    "id": "mqr525dh496ev9t",
+                    "tags": [
+                        "CB"
+                    ],
+                    "type": "EXPENSE",
+                    "label": "Casden CB",
+                    "amount": 2627,
+                    "category": "AUTRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2026-07-05"
+                }
+            ],
+            "adjustments": {},
+            "lastModifiedAt": 1784098780898,
+            "safetyMattress": 3,
+            "defaultCurrency": "EUR",
+            "savingsAccounts": [],
+            "startingBalance": -991867,
+            "criticalThreshold": 500,
+            "savingsAdjustments": {}
+        },
+        "updated_at": "2026-07-15T06:59:42.409+00:00"
+    }
+]
