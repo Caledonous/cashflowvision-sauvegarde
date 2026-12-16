@@ -1,22 +1,5 @@
 [
     {
-        "user_id": "49ea29a1-175b-4044-bc44-c3c451c340da",
-        "data": {
-            "goals": [],
-            "version": "3.0",
-            "operations": [],
-            "adjustments": {},
-            "lastModifiedAt": 1782193889281,
-            "safetyMattress": 3,
-            "defaultCurrency": "EUR",
-            "savingsAccounts": [],
-            "startingBalance": 0,
-            "criticalThreshold": 500,
-            "savingsAdjustments": {}
-        },
-        "updated_at": "2026-06-23T05:51:30.782+00:00"
-    },
-    {
         "user_id": "4e8a036b-7ff8-4275-8188-e61e57a3c47c",
         "data": {
             "goals": [],
@@ -343,7 +326,7 @@
                     "amount": 5500,
                     "category": "LOISIRS",
                     "frequency": "MONTHLY",
-                    "startDate": "2026-12-01"
+                    "startDate": "2027-01-01"
                 },
                 {
                     "id": "mntgxrld02drbkexolzx",
@@ -373,7 +356,7 @@
                     "amount": 3500,
                     "category": "AUTRE",
                     "frequency": "QUARTERLY",
-                    "startDate": "2026-12-01"
+                    "startDate": "2027-02-01"
                 },
                 {
                     "id": "mnth0nwxscvks4h8po",
@@ -676,10 +659,20 @@
                     "category": "TRANSPORT",
                     "frequency": "ANNUAL",
                     "startDate": "2026-05-15"
+                },
+                {
+                    "id": "mxobp77din4p9k6",
+                    "date": "2027-02-15",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Tenue foot corentin",
+                    "amount": 5000,
+                    "category": "AUTRE",
+                    "frequency": "ONCE"
                 }
             ],
             "adjustments": {},
-            "lastModifiedAt": 1796882291824,
+            "lastModifiedAt": 1797316331433,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -687,7 +680,7 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-10T05:58:13.328+00:00"
+        "updated_at": "2026-12-15T06:32:12.945+00:00"
     },
     {
         "user_id": "c7d845e3-87f7-47d6-84b7-175c3178420a",
@@ -2100,7 +2093,7 @@
                 "2026-01": 2500,
                 "2026-05": 2278
             },
-            "lastModifiedAt": 1797282391343,
+            "lastModifiedAt": 1797399718656,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -2108,252 +2101,6 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-14T21:06:32.847+00:00"
-    },
-    {
-        "user_id": "3b9fa734-b52b-4372-b466-8c65d521ba17",
-        "data": {
-            "goals": [],
-            "version": "3.0",
-            "operations": [
-                {
-                    "id": "mqr4mr9ow8a4d2e",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "INCOME",
-                    "label": "Salaire AB",
-                    "amount": 511392,
-                    "category": "SALAIRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-06-25"
-                },
-                {
-                    "id": "mqr4nfhn7tr4gdi",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "INCOME",
-                    "label": "Salaire CB",
-                    "amount": 556593,
-                    "category": "SALAIRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-06-30"
-                },
-                {
-                    "id": "mqr4o3rnudhfhla",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Imp\u00f4ts",
-                    "amount": 104750,
-                    "category": "IMPOTS",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4oovgdwhb3ng",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Assurances",
-                    "amount": 27122,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4pdgzczhdhhv",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Assurance vie",
-                    "amount": 29243,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4qb9sjwt1f9r",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Internet Nautile",
-                    "amount": 5000,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-05"
-                },
-                {
-                    "id": "mqr4qyhnevdigg3",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Netflix",
-                    "amount": 1890,
-                    "category": "LOISIRS",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-20"
-                },
-                {
-                    "id": "mqr4uffz6tszt2p",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Amazon Prime",
-                    "amount": 834,
-                    "category": "LOISIRS",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-08"
-                },
-                {
-                    "id": "mqr4v3u5fn4q4uu",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "OPT AB",
-                    "amount": 6000,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4vn80l3ysn7y",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Apple Music",
-                    "amount": 1311,
-                    "category": "LOISIRS",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4w2uj4w1t5f5",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Apple Cloud",
-                    "amount": 357,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-15"
-                },
-                {
-                    "id": "mqr4wss8vo5rbp1",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Epargne",
-                    "amount": 20000,
-                    "category": "EPARGNE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-01"
-                },
-                {
-                    "id": "mqr4x9ihoojxxdk",
-                    "tags": [
-                        "AB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Casden AB",
-                    "amount": 2627,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-01"
-                },
-                {
-                    "id": "mqr4ytwgbuhkpi3",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Pr\u00eat appartement",
-                    "amount": 231636,
-                    "category": "CREDITS",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-05"
-                },
-                {
-                    "id": "mqr4zgk74yvwoyp",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Location marina",
-                    "amount": 26585,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-10"
-                },
-                {
-                    "id": "mqr4zxt1anpimgm",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Assurance Tacoma",
-                    "amount": 11990,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-05"
-                },
-                {
-                    "id": "mqr50i6o7hkv9fe",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "OPT CB",
-                    "amount": 12730,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-20"
-                },
-                {
-                    "id": "mqr519go592jr32",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Apple CP",
-                    "amount": 1549,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-20"
-                },
-                {
-                    "id": "mqr525dh496ev9t",
-                    "tags": [
-                        "CB"
-                    ],
-                    "type": "EXPENSE",
-                    "label": "Casden CB",
-                    "amount": 2627,
-                    "category": "AUTRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-07-05"
-                }
-            ],
-            "adjustments": {},
-            "lastModifiedAt": 1784098780898,
-            "safetyMattress": 3,
-            "defaultCurrency": "EUR",
-            "savingsAccounts": [],
-            "startingBalance": -991867,
-            "criticalThreshold": 500,
-            "savingsAdjustments": {}
-        },
-        "updated_at": "2026-07-15T06:59:42.409+00:00"
+        "updated_at": "2026-12-16T05:42:00.166+00:00"
     }
 ]
