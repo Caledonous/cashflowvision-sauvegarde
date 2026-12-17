@@ -10,6 +10,11 @@
                         "amount": 2220,
                         "status": "PAID"
                     },
+                    "envpay_mxs0xn1fgzlh": {
+                        "date": "2026-12-17",
+                        "amount": 50,
+                        "status": "PAID"
+                    },
                     "mkeyr0iqrx8tuy9s2f8": {
                         "to": "2027-01",
                         "status": "MOVED"
@@ -46,7 +51,7 @@
                     "name": "Vacances annuelles",
                     "total": 9500,
                     "category": "VACANCES",
-                    "recurrence": "ONCE",
+                    "recurrence": "ANNUAL",
                     "targetMonth": "2028-09"
                 },
                 {
@@ -1419,6 +1424,17 @@
                     "category": "FAMILLE",
                     "frequency": "ONCE",
                     "envelopeId": "env_mxqrgksj"
+                },
+                {
+                    "id": "envpay_mxs0xn1fgzlh",
+                    "date": "2026-12-17",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Kdo anniversaire Co'",
+                    "amount": 50,
+                    "category": "LOISIRS",
+                    "frequency": "ONCE",
+                    "envelopeId": "env_mxqt1wog"
                 }
             ],
             "adjustments": {
@@ -1426,7 +1442,7 @@
                 "2026-05": 2278
             },
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1797467108318,
+            "lastModifiedAt": 1797541275186,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -1434,7 +1450,7 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-17T00:25:09.831+00:00"
+        "updated_at": "2026-12-17T21:01:16.705+00:00"
     },
     {
         "user_id": "4e8a036b-7ff8-4275-8188-e61e57a3c47c",
