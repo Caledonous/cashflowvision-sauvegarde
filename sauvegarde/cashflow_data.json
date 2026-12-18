@@ -5,6 +5,36 @@
             "goals": [],
             "actuals": {
                 "2026-12": {
+                    "mw5yfo086ihos6q": {
+                        "date": "2026-12-18",
+                        "amount": 19,
+                        "status": "PAID"
+                    },
+                    "mkknk0m7n4151kn693": {
+                        "date": "2026-12-18",
+                        "amount": 80,
+                        "status": "PAID"
+                    },
+                    "mkknm21rfkyx60rrso": {
+                        "date": "2026-12-18",
+                        "amount": 513,
+                        "status": "PAID"
+                    },
+                    "mkknnzf6rnp6xrecwl": {
+                        "date": "2026-12-18",
+                        "amount": 348,
+                        "status": "PAID"
+                    },
+                    "mkknvyefjg4r307f68": {
+                        "date": "2026-12-18",
+                        "amount": 8.5,
+                        "status": "PAID"
+                    },
+                    "mkko7oigl361he4oir": {
+                        "date": "2026-12-18",
+                        "amount": 80,
+                        "status": "PAID"
+                    },
                     "envpay_mxqsknvglvjz": {
                         "date": "2026-12-16",
                         "amount": 2220,
@@ -15,9 +45,94 @@
                         "amount": 50,
                         "status": "PAID"
                     },
+                    "mk1tpuyak1epqsaufjf": {
+                        "date": "2026-12-18",
+                        "amount": 6335,
+                        "status": "PAID"
+                    },
+                    "mkeuiq505pt181yoov3": {
+                        "date": "2026-12-18",
+                        "amount": 70,
+                        "status": "PAID"
+                    },
                     "mkeyr0iqrx8tuy9s2f8": {
                         "to": "2027-01",
                         "status": "MOVED"
+                    },
+                    "mkknfkpfhgk1xoil2dw": {
+                        "date": "2026-12-18",
+                        "amount": 1860,
+                        "status": "PAID"
+                    },
+                    "mkkngti0a6ulsj7k3i9": {
+                        "date": "2026-12-18",
+                        "amount": 50,
+                        "status": "PAID"
+                    },
+                    "mkknhm3gguajlzc06fv": {
+                        "date": "2026-12-18",
+                        "amount": 100,
+                        "status": "PAID"
+                    },
+                    "mkknk6n451ji1ip34ht": {
+                        "date": "2026-12-18",
+                        "amount": 80,
+                        "status": "PAID"
+                    },
+                    "mkknpbbuqd8vucl8b4j": {
+                        "date": "2026-12-18",
+                        "amount": 226,
+                        "status": "PAID"
+                    },
+                    "mkknqblygt6iicgno74": {
+                        "date": "2026-12-18",
+                        "amount": 75,
+                        "status": "PAID"
+                    },
+                    "mkknrhp24mbrj6fo979": {
+                        "date": "2026-12-18",
+                        "amount": 587,
+                        "status": "PAID"
+                    },
+                    "mkkntmvksazpkvqkvqg": {
+                        "date": "2026-12-18",
+                        "amount": 48,
+                        "status": "PAID"
+                    },
+                    "mkknueya108a7pw05u1": {
+                        "date": "2026-12-18",
+                        "amount": 22.5,
+                        "status": "PAID"
+                    },
+                    "mkknv4pephvd02uc2zt": {
+                        "date": "2026-12-18",
+                        "amount": 15,
+                        "status": "PAID"
+                    },
+                    "mkknvhybc7n6tkz6y8h": {
+                        "date": "2026-12-18",
+                        "amount": 50,
+                        "status": "PAID"
+                    },
+                    "mkknw7bpnyr78j40nun": {
+                        "date": "2026-12-18",
+                        "amount": 18,
+                        "status": "PAID"
+                    },
+                    "mkknxenk2ylw94aoyk5": {
+                        "date": "2026-12-18",
+                        "amount": 350,
+                        "status": "PAID"
+                    },
+                    "mkko6lhxq0deoh2h2ea": {
+                        "date": "2026-12-18",
+                        "amount": 240,
+                        "status": "PAID"
+                    },
+                    "mkknspre1huucyt3z67h": {
+                        "date": "2026-12-18",
+                        "amount": 13,
+                        "status": "PAID"
                     }
                 }
             },
@@ -1442,7 +1557,7 @@
                 "2026-05": 2278
             },
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1797541275186,
+            "lastModifiedAt": 1797564644573,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -1450,13 +1565,15 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-17T21:01:16.705+00:00"
+        "updated_at": "2026-12-18T03:30:46.076+00:00"
     },
     {
         "user_id": "4e8a036b-7ff8-4275-8188-e61e57a3c47c",
         "data": {
             "goals": [],
+            "actuals": {},
             "version": "3.0",
+            "envelopes": [],
             "operations": [
                 {
                     "id": "mkhqjoeahhbcc457dga",
@@ -1817,9 +1934,10 @@
                     "tags": [],
                     "type": "EXPENSE",
                     "label": "Voiturette Corentin",
-                    "amount": 55000,
+                    "amount": 75000,
                     "category": "TRANSPORT",
-                    "frequency": "ONCE"
+                    "frequency": "ONCE",
+                    "envelopeId": null
                 },
                 {
                     "id": "mnthndj53ys579x284s",
@@ -2125,14 +2243,15 @@
                 }
             ],
             "adjustments": {},
-            "lastModifiedAt": 1797316331433,
+            "anchorMonth": "2026-12",
+            "lastModifiedAt": 1797624786127,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
-            "startingBalance": 1999360,
+            "startingBalance": 2147921,
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-15T06:32:12.945+00:00"
+        "updated_at": "2026-12-18T20:13:07.637+00:00"
     }
 ]
