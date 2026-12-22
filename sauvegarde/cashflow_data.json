@@ -737,6 +737,11 @@
                         "amount": 6335,
                         "status": "PAID"
                     },
+                    "mk1uemog49eou5tisph": {
+                        "date": "2026-12-21",
+                        "amount": 600,
+                        "status": "PAID"
+                    },
                     "mkeuiq505pt181yoov3": {
                         "date": "2026-12-18",
                         "amount": 70,
@@ -892,10 +897,11 @@
                     "tags": [],
                     "type": "INCOME",
                     "label": "Augmentation salaire",
-                    "amount": 250,
+                    "amount": 235,
                     "category": "SALAIRE",
                     "frequency": "MONTHLY",
-                    "startDate": "2027-01-01"
+                    "startDate": "2027-01-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mk1ualnjqnti2a9jik",
@@ -2112,9 +2118,10 @@
                     "tags": [],
                     "type": "INCOME",
                     "label": "Rattrapage salaire 2026",
-                    "amount": 1500,
+                    "amount": 1200,
                     "category": "SALAIRE",
-                    "frequency": "ONCE"
+                    "frequency": "ONCE",
+                    "envelopeId": null
                 },
                 {
                     "id": "mrl8rn92x9p8ts6",
@@ -2132,9 +2139,10 @@
                     "tags": [],
                     "type": "EXPENSE",
                     "label": "Stage NZ Kez",
-                    "amount": 1800,
+                    "amount": 1500,
                     "category": "VACANCES",
-                    "frequency": "ONCE"
+                    "frequency": "ONCE",
+                    "envelopeId": null
                 },
                 {
                     "id": "mtcm8anhfqvei88",
@@ -2244,7 +2252,7 @@
                 "2026-05": 2278
             },
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1797637236494,
+            "lastModifiedAt": 1797898798155,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -2252,6 +2260,6 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-18T23:40:38+00:00"
+        "updated_at": "2026-12-22T00:19:59.657+00:00"
     }
 ]
