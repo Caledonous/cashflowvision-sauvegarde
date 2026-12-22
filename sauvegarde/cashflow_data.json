@@ -2252,7 +2252,7 @@
                 "2026-05": 2278
             },
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1797898798155,
+            "lastModifiedAt": 1797910282416,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -2260,6 +2260,6 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-22T00:19:59.657+00:00"
+        "updated_at": "2026-12-22T03:31:23.918+00:00"
     }
 ]
