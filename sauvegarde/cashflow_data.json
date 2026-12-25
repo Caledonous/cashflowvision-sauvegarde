@@ -9,13 +9,14 @@
             "operations": [
                 {
                     "id": "mkhqjoeahhbcc457dga",
+                    "date": "2026-12-25",
                     "tags": [],
                     "type": "INCOME",
                     "label": "SALAIRE EEC",
                     "amount": 345000,
                     "category": "SALAIRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2026-12-27"
+                    "frequency": "ONCE",
+                    "envelopeId": null
                 },
                 {
                     "id": "mkhqmoc23f5vu91i9ew",
@@ -45,7 +46,8 @@
                     "amount": 155000,
                     "category": "LOGEMENT",
                     "frequency": "MONTHLY",
-                    "startDate": "2027-01-01"
+                    "startDate": "2027-02-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mkhqumfyl3dxsuktmu",
@@ -156,7 +158,8 @@
                     "amount": 7000,
                     "category": "AUTRE",
                     "frequency": "MONTHLY",
-                    "startDate": "2027-01-01"
+                    "startDate": "2027-02-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mkhr7sn3ztjo5isf989",
@@ -325,10 +328,11 @@
                     "tags": [],
                     "type": "EXPENSE",
                     "label": "Sport Tiphaine",
-                    "amount": 5500,
+                    "amount": 10000,
                     "category": "LOISIRS",
                     "frequency": "MONTHLY",
-                    "startDate": "2027-01-01"
+                    "startDate": "2027-03-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mntgxrld02drbkexolzx",
@@ -362,11 +366,11 @@
                 },
                 {
                     "id": "mnth0nwxscvks4h8po",
-                    "date": "2027-01-01",
+                    "date": "2027-02-01",
                     "tags": [],
                     "type": "EXPENSE",
                     "label": "Voiturette Corentin",
-                    "amount": 75000,
+                    "amount": 90000,
                     "category": "TRANSPORT",
                     "frequency": "ONCE",
                     "envelopeId": null
@@ -429,7 +433,8 @@
                     "amount": 14000,
                     "category": "VACANCES",
                     "frequency": "ANNUAL",
-                    "startDate": "2026-12-01"
+                    "startDate": "2027-12-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mnthxfn0k7kt7ehkuu",
@@ -490,7 +495,8 @@
                     "amount": 7500,
                     "category": "TRANSPORT",
                     "frequency": "MONTHLY",
-                    "startDate": "2027-04-01"
+                    "startDate": "2027-04-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mpkjmsg2eribwo5",
@@ -500,7 +506,8 @@
                     "amount": 50000,
                     "category": "LOISIRS",
                     "frequency": "ANNUAL",
-                    "startDate": "2026-12-01"
+                    "startDate": "2027-12-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mpw19glwu7ytg7v",
@@ -560,7 +567,8 @@
                     "amount": 30000,
                     "category": "LOGEMENT",
                     "frequency": "ANNUAL",
-                    "startDate": "2026-12-01"
+                    "startDate": "2027-12-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mqix7vzi47pukd1",
@@ -658,10 +666,11 @@
                     "type": "EXPENSE",
                     "label": "ASSURANCE VOITURE MOI RAV 4",
                     "amount": 50000,
-                    "endDate": "2028-05-15",
+                    "endDate": "2027-05-15",
                     "category": "TRANSPORT",
                     "frequency": "ANNUAL",
-                    "startDate": "2026-05-15"
+                    "startDate": "2026-05-15",
+                    "envelopeId": null
                 },
                 {
                     "id": "mxobp77din4p9k6",
@@ -672,19 +681,30 @@
                     "amount": 5000,
                     "category": "AUTRE",
                     "frequency": "ONCE"
+                },
+                {
+                    "id": "my291bzipxw9cxr",
+                    "tags": [],
+                    "type": "INCOME",
+                    "label": "SALAIRE EEC 2027",
+                    "amount": 355000,
+                    "category": "SALAIRE",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-01-26",
+                    "envelopeId": null
                 }
             ],
             "adjustments": {},
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1797624786127,
+            "lastModifiedAt": 1798158543875,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
-            "startingBalance": 2147921,
+            "startingBalance": 1929667,
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-18T20:13:07.637+00:00"
+        "updated_at": "2026-12-25T00:29:05.387+00:00"
     },
     {
         "user_id": "c7d845e3-87f7-47d6-84b7-175c3178420a",
@@ -852,19 +872,11 @@
                 },
                 {
                     "id": "env_mxqt4tq5",
-                    "name": "Vacances amoureux 2027",
+                    "name": "Vacances Brisbane mai 2027",
                     "total": 2314,
                     "category": "VACANCES",
                     "recurrence": "ONCE",
                     "targetMonth": "2027-05"
-                },
-                {
-                    "id": "env_mxqt5zbw",
-                    "name": "Vacances annuelles",
-                    "total": 9500,
-                    "category": "VACANCES",
-                    "recurrence": "ANNUAL",
-                    "targetMonth": "2028-09"
                 },
                 {
                     "id": "env_mxqti947",
@@ -873,6 +885,30 @@
                     "category": "VACANCES",
                     "recurrence": "ONCE",
                     "targetMonth": "2027-12"
+                },
+                {
+                    "id": "env_my3hm2yt",
+                    "name": "Vacances annuelles 2028",
+                    "total": 9500,
+                    "category": "VACANCES",
+                    "recurrence": "ONCE",
+                    "targetMonth": "2028-09"
+                },
+                {
+                    "id": "env_my3hpetk",
+                    "name": "Vacances annuelles 2029",
+                    "total": 20000,
+                    "category": "VACANCES",
+                    "recurrence": "ONCE",
+                    "targetMonth": "2029-12"
+                },
+                {
+                    "id": "env_my3hqxb8",
+                    "name": "Vacances annuelles",
+                    "total": 9500,
+                    "category": "VACANCES",
+                    "recurrence": "ANNUAL",
+                    "targetMonth": "2030-09"
                 }
             ],
             "operations": [
@@ -1040,16 +1076,6 @@
                     "startDate": "2028-01-01"
                 },
                 {
-                    "id": "mk3428kgrjh60t3jfa9",
-                    "tags": [],
-                    "type": "INCOME",
-                    "label": "R\u00e9duction frais Kez' NC",
-                    "amount": 335,
-                    "category": "SALAIRE",
-                    "frequency": "MONTHLY",
-                    "startDate": "2027-09-01"
-                },
-                {
                     "id": "mk3np5uo3s7ozpj9igc",
                     "date": "2026-03-01",
                     "tags": [],
@@ -1106,9 +1132,11 @@
                     "type": "EXPENSE",
                     "label": "Compte joint (logement, nourriture)",
                     "amount": 1860,
+                    "endDate": "2027-08-26",
                     "category": "LOGEMENT",
                     "frequency": "MONTHLY",
-                    "startDate": "2026-01-01"
+                    "startDate": "2026-01-01",
+                    "envelopeId": null
                 },
                 {
                     "id": "mkkngti0a6ulsj7k3i9",
@@ -2250,6 +2278,17 @@
                     "category": "LOISIRS",
                     "frequency": "ONCE",
                     "envelopeId": "env_mxqt1wog"
+                },
+                {
+                    "id": "my3ij0qs2i5lpuv",
+                    "tags": [],
+                    "type": "EXPENSE",
+                    "label": "Compte joint 2",
+                    "amount": 1600,
+                    "category": "LOGEMENT",
+                    "frequency": "MONTHLY",
+                    "startDate": "2027-09-02",
+                    "envelopeId": null
                 }
             ],
             "adjustments": {
@@ -2257,7 +2296,7 @@
                 "2026-05": 2278
             },
             "anchorMonth": "2026-12",
-            "lastModifiedAt": 1798061140185,
+            "lastModifiedAt": 1798235727608,
             "safetyMattress": 3,
             "defaultCurrency": "EUR",
             "savingsAccounts": [],
@@ -2265,6 +2304,6 @@
             "criticalThreshold": 500,
             "savingsAdjustments": {}
         },
-        "updated_at": "2026-12-23T21:25:41.94+00:00"
+        "updated_at": "2026-12-25T21:55:29.94+00:00"
     }
 ]
